@@ -1,0 +1,53 @@
+@import "tailwindcss";
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/600.css";
+@import "@fontsource/noto-nastaliq-urdu/400.css";
+
+@theme {
+  --color-primary: #1B7F4B;
+  --color-primary-dark: #0F5C36;
+  --color-primary-light: #E6F4EC;
+  --color-accent: #3FBF7F;
+  --color-danger: #C0392B;
+  --color-on-dark: #F5FFF9;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-urdu: "Noto Nastaliq Urdu", "Inter", sans-serif;
+}
+
+:root {
+  color-scheme: light;
+  font-family: var(--font-sans);
+  line-height: 1.5;
+}
+
+html.dark {
+  color-scheme: dark;
+}
+
+html.large-text {
+  font-size: 18px;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #0B3D2A;
+  color: #0a1f14;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.font-urdu {
+  font-family: var(--font-urdu);
+  line-height: 2;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

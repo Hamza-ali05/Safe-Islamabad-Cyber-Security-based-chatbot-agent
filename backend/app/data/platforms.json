@@ -1,0 +1,79 @@
+{
+  "note": "Platform menus change often. Every entry is [VERIFY] before release.",
+  "last_reviewed": null,
+  "platforms": [
+    {
+      "id": "whatsapp",
+      "name": "WhatsApp",
+      "steps_en": [
+        "Open the chat or contact → Menu (⋮) → Report",
+        "Choose the reason and submit",
+        "Optionally block the contact",
+        "Keep screenshots of the report confirmation [VERIFY]"
+      ]
+    },
+    {
+      "id": "facebook",
+      "name": "Facebook",
+      "steps_en": [
+        "Open the post/profile → ··· → Find support or report",
+        "Select harassment or impersonation as relevant",
+        "Submit and save a screenshot [VERIFY]"
+      ]
+    },
+    {
+      "id": "instagram",
+      "name": "Instagram",
+      "steps_en": [
+        "Open profile or post → Menu → Report",
+        "Follow on-screen reasons",
+        "Block if needed; keep evidence [VERIFY]"
+      ]
+    },
+    {
+      "id": "tiktok",
+      "name": "TikTok",
+      "steps_en": [
+        "Share → Report",
+        "Select the matching category",
+        "Submit; keep record [VERIFY]"
+      ]
+    },
+    {
+      "id": "x",
+      "name": "X (Twitter)",
+      "steps_en": [
+        "Post ··· → Report post / Report account",
+        "Follow prompts",
+        "Block and mute as needed [VERIFY]"
+      ]
+    },
+    {
+      "id": "snapchat",
+      "name": "Snapchat",
+      "steps_en": [
+        "Profile → ⋮ → Report",
+        "Submit reason",
+        "Block; note that snaps may disappear — screenshot early [VERIFY]"
+      ]
+    },
+    {
+      "id": "youtube",
+      "name": "YouTube",
+      "steps_en": [
+        "··· under video or on channel → Report",
+        "Choose harassment / privacy",
+        "Submit [VERIFY]"
+      ]
+    },
+    {
+      "id": "gmail",
+      "name": "Gmail",
+      "steps_en": [
+        "Open message → ⋮ → Report phishing or Report spam",
+        "For account takeover use Google Account recovery",
+        "Enable 2-Step Verification [VERIFY]"
+      ]
+    }
+  ]
+}

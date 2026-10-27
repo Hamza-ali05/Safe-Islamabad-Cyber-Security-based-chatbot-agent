@@ -1,0 +1,22 @@
+{
+ "agency_note": "NCCIA (National Cyber Crime Investigation Agency) is the primary route and took over the FIA Cyber Crime Wing. 2025 press reports said the FIA no longer handles cybercrime; other reporting says some powers may have returned to the FIA. Do not hard-code an assumption: report to NCCIA and, if they direct you to the FIA or your local police station, follow that. [VERIFY]",
+ "stale_after_days": 90,
+ "entries": [
+  {"id":"nccia_helpline","name":"NCCIA helpline","type":"agency","phone":"1799","email":null,"url":null,"hours":null,"language":"en/ur","last_verified":null,"verified":false,"enabled":true,"note":"[VERIFY] Public reports describe 1799 as the helpline."},
+  {"id":"nccia_helpdesk","name":"NCCIA helpdesk","type":"agency","phone":"051-9106691","email":"helpdesk@nr3c.gov.pk","url":null,"hours":null,"language":"en/ur","last_verified":null,"verified":false,"enabled":true,"note":"[VERIFY] Reported in 2025 news."},
+  {"id":"nccia_portal","name":"NCCIA online complaint portal","type":"portal","phone":null,"email":null,"url":"https://complaint.nccia.gov.pk","hours":null,"language":"en/ur","last_verified":null,"verified":false,"enabled":true,"note":"[VERIFY] Reported in 2025 news."},
+  {"id":"nccia_isb_office","name":"NCCIA Islamabad office","type":"agency","phone":null,"email":null,"url":null,"hours":null,"language":"en/ur","last_verified":null,"verified":false,"enabled":false,"note":"[VERIFY] Add current address from the official site. Disabled until a human fills it in."},
+  {"id":"fia","name":"FIA","type":"agency","phone":null,"email":null,"url":null,"hours":null,"language":"en/ur","last_verified":null,"verified":false,"enabled":false,"note":"Status unsettled; disabled by default. See agency_note. [VERIFY]"},
+  {"id":"rescue_1122","name":"Rescue 1122","type":"emergency","phone":"1122","email":null,"url":null,"hours":"24/7","language":"en/ur","last_verified":null,"verified":false,"enabled":true,"note":"Emergency [VERIFY]"},
+  {"id":"police_15","name":"Police","type":"emergency","phone":"15","email":null,"url":null,"hours":"24/7","language":"en/ur","last_verified":null,"verified":false,"enabled":true,"note":"Emergency [VERIFY]"},
+  {"id":"drf","name":"Digital Rights Foundation helpline","type":"helpline","phone":"0800-39393","email":null,"url":null,"hours":"Daytime hours","language":"en/ur","last_verified":null,"verified":false,"enabled":true,"note":"From the thesis (DRF, 2025) [VERIFY]"},
+  {"id":"mental_health","name":"Mental-health helpline (Islamabad)","type":"helpline","phone":null,"email":null,"url":null,"hours":null,"language":"en/ur","last_verified":null,"verified":false,"enabled":false,"note":"[VERIFY] Research and add a real number; not invented here."},
+  {"id":"child_protection","name":"Child protection referral (Islamabad)","type":"helpline","phone":null,"email":null,"url":null,"hours":null,"language":"en/ur","last_verified":null,"verified":false,"enabled":false,"note":"[VERIFY] Research and add a real number; not invented here."}
+ ],
+ "groups": {
+  "EMERGENCY": ["rescue_1122","police_15","mental_health"],
+  "NCCIA": ["nccia_helpline","nccia_helpdesk","nccia_portal","nccia_isb_office"],
+  "DRF": ["drf"],
+  "CHILD": ["child_protection"]
+ }
+}

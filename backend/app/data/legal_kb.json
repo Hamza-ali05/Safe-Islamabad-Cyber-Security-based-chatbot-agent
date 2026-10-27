@@ -1,0 +1,10 @@
+{
+ "note": "Plain-language summaries of PECA 2016 provisions. PECA has been amended; every entry is [VERIFY] against the current official text. Penalties are intentionally NOT included and the app never quotes them.",
+ "entries": [
+  {"section":"3","title":"Unauthorised access to information system","plain_summary":"Getting into someone's device or account without permission may be covered here.","source_url":null,"last_verified":null,"verified":false},
+  {"section":"16","title":"Unauthorised use of identity information","plain_summary":"Using someone else's identity details without permission may be covered here.","source_url":null,"last_verified":null,"verified":false},
+  {"section":"20","title":"Offences against dignity of a natural person","plain_summary":"Sharing false or harmful information that harms someone's reputation or privacy may be covered here.","source_url":null,"last_verified":null,"verified":false},
+  {"section":"21","title":"Offences against modesty of a natural person and minor","plain_summary":"Intimate or sexual images, and online sexual abuse or blackmail, especially involving minors, may be covered here.","source_url":null,"last_verified":null,"verified":false},
+  {"section":"24","title":"Cyber stalking","plain_summary":"Repeated unwanted contact, monitoring or following someone online may be covered here.","source_url":null,"last_verified":null,"verified":false}
+ ]
+}

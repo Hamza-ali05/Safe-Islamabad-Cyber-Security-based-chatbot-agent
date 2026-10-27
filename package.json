@@ -1,0 +1,56 @@
+{
+  "name": "safe-isb",
+  "version": "1.0.0",
+  "private": true,
+  "author": "SAFE-ISB",
+  "description": "SAFE-ISB desktop cyber crime guidance assistant for Islamabad",
+  "main": "electron/dist/main.js",
+  "scripts": {
+    "dev:renderer": "npm run dev --prefix renderer",
+    "dev:electron": "npm run build:electron && electron .",
+    "dev": "npm run build:renderer && npm run build:electron && electron .",
+    "build:renderer": "npm run build --prefix renderer",
+    "build:electron": "tsc -p electron/tsconfig.json",
+    "build": "npm run build:renderer && npm run build:electron",
+    "dist": "powershell -ExecutionPolicy Bypass -File ./build.ps1",
+    "dist:ui": "npm run build && electron-builder --win nsis",
+    "test": "npm run test --prefix renderer",
+    "test:backend": "python -m pytest -q"
+  },
+  "build": {
+    "appId": "pk.safeisb.app",
+    "productName": "SAFE-ISB",
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "electron/dist/**/*",
+      "renderer/dist/**/*",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "backend/dist/safe-isb-backend.exe",
+        "to": "backend/safe-isb-backend.exe"
+      }
+    ],
+    "win": {
+      "target": ["nsis"],
+      "icon": "build/icon.ico",
+      "artifactName": "SAFE-ISB-Setup-${version}.${ext}",
+      "signAndEditExecutable": false
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "deleteAppDataOnUninstall": true
+    }
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "electron": "^35.0.0",
+    "electron-builder": "^25.1.8",
+    "typescript": "^5.8.2"
+  }
+}
