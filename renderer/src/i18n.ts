@@ -81,6 +81,11 @@ const STRINGS = {
     trustedContact: 'Message my trusted person',
     trustedHint: 'Optional. Opens SMS/WhatsApp with a short message. Nothing is sent automatically.',
     updateContacts: 'Update contacts from file',
+    riskLevel: 'Risk level',
+    tierLow: 'Low',
+    tierModerate: 'Moderate',
+    tierHigh: 'High',
+    tierCrisis: 'Crisis',
   },
   ur: {
     appName: 'SAFE-ISB',
@@ -126,6 +131,11 @@ const STRINGS = {
     trustedContact: 'بھروسے مند شخص کو پیغام',
     trustedHint: 'اختیاری۔ SMS/WhatsApp کھلتا ہے۔ خودبخود نہیں بھیجتا۔',
     updateContacts: 'فائل سے رابطے اپڈیٹ',
+    riskLevel: 'خطرے کی سطح',
+    tierLow: 'کم',
+    tierModerate: 'درمیانی',
+    tierHigh: 'زیادہ',
+    tierCrisis: 'بحرانی',
   },
   roman: {
     appName: 'SAFE-ISB',
@@ -171,6 +181,11 @@ const STRINGS = {
     trustedContact: 'Trusted person ko message',
     trustedHint: 'Optional. SMS/WhatsApp khulta hai. Auto-send nahi.',
     updateContacts: 'File se contacts update',
+    riskLevel: 'Risk level',
+    tierLow: 'Low',
+    tierModerate: 'Moderate',
+    tierHigh: 'High',
+    tierCrisis: 'Crisis',
   },
 } as const
 

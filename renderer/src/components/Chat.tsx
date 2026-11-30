@@ -11,6 +11,22 @@ function uid() {
   return `${Date.now()}-${Math.random().toString(36).slice(2, 8)}`
 }
 
+function riskLabel(kind: string | undefined, tier: string | null | undefined, lang: 'en' | 'ur' | 'roman') {
+  if (kind === 'crisis') return t(lang, 'tierCrisis')
+  if (tier === 'low') return t(lang, 'tierLow')
+  if (tier === 'moderate') return t(lang, 'tierModerate')
+  if (tier === 'high') return t(lang, 'tierHigh')
+  return null
+}
+
+function riskClass(kind: string | undefined, tier: string | null | undefined) {
+  if (kind === 'crisis') return 'bg-danger/15 text-danger'
+  if (tier === 'high') return 'bg-amber-100 text-amber-900 dark:bg-amber-900/40 dark:text-amber-100'
+  if (tier === 'moderate') return 'bg-primary/10 text-primary-dark dark:text-accent'
+  if (tier === 'low') return 'bg-primary-light text-primary-dark'
+  return ''
+}
+
 export function Chat({
   settings,
   sessionId,
@@ -230,6 +246,7 @@ export function Chat({
       <div className="flex-1 space-y-3 overflow-y-auto px-3 py-4">
         {messages.map((m) => {
           const rtl = isRtl(m.language || lang)
+          const label = m.role === 'bot' ? riskLabel(m.kind, m.tier, lang) : null
           return (
             <motion.div
               key={m.id}
@@ -245,6 +262,11 @@ export function Chat({
                     : 'border-l-4 border-primary bg-white text-[#123] dark:bg-[#0d3a28] dark:text-on-dark'
                 } ${m.language === 'ur' ? 'font-urdu' : ''}`}
               >
+                {label && (
+                  <p className={`mb-2 inline-block rounded-md px-2 py-0.5 text-xs font-medium ${riskClass(m.kind, m.tier)}`}>
+                    {t(lang, 'riskLevel')}: {label}
+                  </p>
+                )}
                 {m.text}
                 {m.streaming && <span className="ml-1 inline-block animate-pulse">▍</span>}
                 {m.notice && <p className="mt-2 text-xs opacity-80">{m.notice}</p>}
